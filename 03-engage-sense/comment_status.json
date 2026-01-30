@@ -1,0 +1,102 @@
+[
+  {
+    "commentId": 1,
+    "status": "approved"
+  },
+  {
+    "commentId": 2,
+    "status": "approved"
+  },
+  {
+    "commentId": 3,
+    "status": "approved"
+  },
+  {
+    "commentId": 4,
+    "status": "approved"
+  },
+  {
+    "commentId": 5,
+    "status": "approved"
+  },
+  {
+    "commentId": 6,
+    "status": "rejected"
+  },
+  {
+    "commentId": 7,
+    "status": "approved"
+  },
+  {
+    "commentId": 8,
+    "status": "approved"
+  },
+  {
+    "commentId": 9,
+    "status": "approved"
+  },
+  {
+    "commentId": 10,
+    "status": "approved"
+  },
+  {
+    "commentId": 11,
+    "status": "approved"
+  },
+  {
+    "commentId": 12,
+    "status": "approved"
+  },
+  {
+    "commentId": 13,
+    "status": "approved"
+  },
+  {
+    "commentId": 14,
+    "status": "rejected"
+  },
+  {
+    "commentId": 15,
+    "status": "approved"
+  },
+  {
+    "commentId": 16,
+    "status": "approved"
+  },
+  {
+    "commentId": 17,
+    "status": "approved"
+  },
+  {
+    "commentId": 18,
+    "status": "approved"
+  },
+  {
+    "commentId": 19,
+    "status": "approved"
+  },
+  {
+    "commentId": 20,
+    "status": "approved"
+  },
+  {
+    "commentId": 21,
+    "status": "approved"
+  },
+  {
+    "commentId": 22,
+    "status": "rejected"
+  },
+  {
+    "commentId": 23,
+    "status": "approved"
+  },
+  {
+    "commentId": 24,
+    "status": "approved"
+  },
+  {
+    "commentId": 25,
+    "status": "approved"
+  }
+]

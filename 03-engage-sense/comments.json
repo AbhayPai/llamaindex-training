@@ -1,0 +1,227 @@
+[
+  {
+    "postId": 201,
+    "commentId": 1,
+    "commentText": "Fantastic article, very insightful.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:00:00Z",
+    "updatedTimestamp": "2025-01-01T09:00:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 2,
+    "commentText": "I think some parts are misleading.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:10:00Z",
+    "updatedTimestamp": "2025-01-01T09:10:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 3,
+    "commentText": "Can you explain what you mean by misleading?",
+    "parentCommentId": 2,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:15:00Z",
+    "updatedTimestamp": "2025-01-01T09:15:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 4,
+    "commentText": "Mainly the performance comparison section.",
+    "parentCommentId": 3,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:20:00Z",
+    "updatedTimestamp": "2025-01-01T09:20:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 5,
+    "commentText": "I thought that section was fine.",
+    "parentCommentId": 4,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:25:00Z",
+    "updatedTimestamp": "2025-01-01T09:25:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 6,
+    "commentText": "It lacks benchmarks though.",
+    "parentCommentId": 5,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:30:00Z",
+    "updatedTimestamp": "2025-01-01T09:30:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 7,
+    "commentText": "Benchmarks would improve credibility.",
+    "parentCommentId": 6,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:35:00Z",
+    "updatedTimestamp": "2025-01-01T09:35:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 8,
+    "commentText": "True, but it’s meant for beginners.",
+    "parentCommentId": 7,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:40:00Z",
+    "updatedTimestamp": "2025-01-01T09:40:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 9,
+    "commentText": "Even beginners deserve accuracy.",
+    "parentCommentId": 8,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:45:00Z",
+    "updatedTimestamp": "2025-01-01T09:45:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 10,
+    "commentText": "Fair point, accuracy is important.",
+    "parentCommentId": 9,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:50:00Z",
+    "updatedTimestamp": "2025-01-01T09:50:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 11,
+    "commentText": "Glad we can agree on that.",
+    "parentCommentId": 10,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T09:55:00Z",
+    "updatedTimestamp": "2025-01-01T09:55:00Z"
+  },
+  {
+    "postId": 201,
+    "commentId": 12,
+    "commentText": "Overall still a good read.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-01T10:00:00Z",
+    "updatedTimestamp": "2025-01-01T10:00:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 13,
+    "commentText": "This post is outdated.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T08:00:00Z",
+    "updatedTimestamp": "2025-01-02T08:00:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 14,
+    "commentText": "I disagree, it still applies.",
+    "parentCommentId": 13,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T08:10:00Z",
+    "updatedTimestamp": "2025-01-02T08:10:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 15,
+    "commentText": "Some tools mentioned are deprecated.",
+    "parentCommentId": 14,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T08:20:00Z",
+    "updatedTimestamp": "2025-01-02T08:20:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 16,
+    "commentText": "That’s true, an update would help.",
+    "parentCommentId": 15,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T08:30:00Z",
+    "updatedTimestamp": "2025-01-02T08:30:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 17,
+    "commentText": "Still useful for understanding basics.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T08:45:00Z",
+    "updatedTimestamp": "2025-01-02T08:45:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 18,
+    "commentText": "Excellent breakdown of a complex topic.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:00:00Z",
+    "updatedTimestamp": "2025-01-03T11:00:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 19,
+    "commentText": "I found it confusing.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:10:00Z",
+    "updatedTimestamp": "2025-01-03T11:10:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 20,
+    "commentText": "Which part confused you?",
+    "parentCommentId": 19,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:20:00Z",
+    "updatedTimestamp": "2025-01-03T11:20:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 21,
+    "commentText": "The examples helped a lot.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:30:00Z",
+    "updatedTimestamp": "2025-01-03T11:30:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 22,
+    "commentText": "Needs better formatting.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:40:00Z",
+    "updatedTimestamp": "2025-01-03T11:40:00Z"
+  },
+  {
+    "postId": 203,
+    "commentId": 23,
+    "commentText": "Formatting didn’t bother me.",
+    "parentCommentId": 22,
+    "status": "approved",
+    "createdTimestamp": "2025-01-03T11:50:00Z",
+    "updatedTimestamp": "2025-01-03T11:50:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 24,
+    "commentText": "Poorly written and hard to follow.",
+    "parentCommentId": null,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T09:00:00Z",
+    "updatedTimestamp": "2025-01-02T09:00:00Z"
+  },
+  {
+    "postId": 202,
+    "commentId": 25,
+    "commentText": "I thought it was clear enough.",
+    "parentCommentId": 24,
+    "status": "approved",
+    "createdTimestamp": "2025-01-02T09:10:00Z",
+    "updatedTimestamp": "2025-01-02T09:10:00Z"
+  }
+]
